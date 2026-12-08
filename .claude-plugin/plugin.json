@@ -1,0 +1,20 @@
+{
+  "name": "uplifted",
+  "displayName": "Uplifted",
+  "version": "1.0.0",
+  "description": "Creative analysis skills for performance and creative teams, paired with the Uplifted connector: find footage in plain English, tear down winning ads scene by scene, spot fatigue, plan what to test next and build boards from your library.",
+  "author": {
+    "name": "Uplifted, Inc.",
+    "url": "https://www.uplifted.ai"
+  },
+  "homepage": "https://www.uplifted.ai/marketing-mcp",
+  "license": "MIT",
+  "keywords": [
+    "creative analytics",
+    "ads",
+    "marketing",
+    "digital asset management",
+    "creative strategy"
+  ],
+  "privacyPolicyUrl": "https://www.uplifted.ai/privacy-policy"
+}

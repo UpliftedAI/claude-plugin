@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uplifted": {
+      "type": "http",
+      "url": "https://api.uplifted.ai/mcp"
+    }
+  }
+}
