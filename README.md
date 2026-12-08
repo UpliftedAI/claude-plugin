@@ -1,36 +1,41 @@
 # Uplifted for Claude
 
-Uplifted is a creative library for performance, creative and brand teams. It keeps every ad, video, image and raw clip in one place, tags it with AI down to the scene, and ties it to results from Meta, TikTok, Google and Snapchat.
+Uplifted is the AI creative library for creative, brand, marketing and agency teams. Every video, image and design your team makes lives in one place, tagged by what's said, shown and felt, searchable down to the exact moment, and tied to how it performed.
 
-This plugin pairs the Uplifted connector with 13 skills, so Claude can answer questions about your creative from your real library and results: which ads are working and why, which scene carried a winner, what is fatiguing, what to test next, and where the footage you need already lives.
+This plugin brings that library into Claude. It pairs the Uplifted connector with 13 skills, so Claude works from your real creative: finding the footage you already have, organizing it into boards, sharing it with the people who need it, keeping it on brand, and showing which creative works and why.
 
 ## What's included
 
-- **Uplifted connector** (`https://api.uplifted.ai/mcp`): search assets, rank ads, read scene-level creative clips, pull creative analytics, build boards and create share links. You sign in with your Uplifted account.
+- **Uplifted connector** (`https://api.uplifted.ai/mcp`): search your library in plain English, read asset details and transcripts, organize folders, tags and boards, comment on a moment in a video, create share links, and pull creative results across channels. You sign in with your Uplifted account.
 - **Skills:**
-  - `uplifted-workflow`: which Uplifted tools to use for each kind of question
-  - `natural-language-footage-finder`: find footage by describing it
-  - `scene-level-teardown`: break a winning ad into scenes and find the one that carried it
-  - `fatigue-differential-diagnosis`: tell creative fatigue apart from audience, offer or tracking problems
-  - `what-to-test-next-strategist`: plan the next tests from winners and untested space
-  - `modular-hook-library`: build a hook inventory ranked by performance
-  - `reuse-repurpose-engine`: get more from footage you already have
-  - `auto-board-builder`: starter boards from a freshly connected library
-  - `five-line-daily-triage` and `monthly-deep-audit`: daily and monthly creative reviews
-  - `brand-context-pack-for-ai`, `on-brand-guardrail-auditor` and `ai-slop-detector`: keep AI-assisted creative on brand
+  - Find and reuse
+    - `uplifted-workflow`: which Uplifted tools to use for each kind of request
+    - `natural-language-footage-finder`: find footage by describing it
+    - `reuse-repurpose-engine`: get more from footage you already have
+    - `auto-board-builder`: starter boards from a freshly connected library
+  - Keep it on brand
+    - `brand-context-pack-for-ai`: a brand context pack Claude can work from
+    - `on-brand-guardrail-auditor`: check creative against your brand rules
+    - `ai-slop-detector`: catch generic, AI-looking creative before it ships
+  - Learn what works
+    - `scene-level-teardown`: break a strong video into scenes and find the one that carried it
+    - `modular-hook-library`: build a library of openings ranked by results
+    - `what-to-test-next-strategist`: plan the next round from what worked and what's untried
+    - `fatigue-differential-diagnosis`: tell creative fatigue apart from audience, offer or tracking problems
+    - `five-line-daily-triage` and `monthly-deep-audit`: daily and monthly creative reviews
 
 Most skills also work on a pasted export if the connector isn't connected.
 
 ## Requirements
 
-An Uplifted account. Ad performance needs a connected ad account; scene-level clips depend on your plan.
+An Uplifted account. Performance data needs an ad account connected in Uplifted; creative clips depend on your plan.
 
 ## Example prompts
 
-- "Which of our TikTok ads worked best in the last 14 days, and what do the winners have in common?"
-- "Find unboxing footage with a hand holding the product, vertical, from the last 3 months."
-- "Tear down our top ad scene by scene and give me the raw clips to remix it."
-- "Build a board of hooks that beat our average hook rate."
+- "Find every clip where someone talks about our new formula and put them on a board for the editor."
+- "What have we already shot for the summer campaign, and what's missing for the brief?"
+- "Share the approved assets for this launch with the agency."
+- "Which of our videos performed best this month, and what do they have in common?"
 
 ## Support and privacy
 

@@ -1,11 +1,11 @@
 ---
 name: uplifted-workflow
-description: Use this skill whenever the user asks about their ad creative, creative library or ad performance with the Uplifted connector available — finding assets or footage, which ads are working, scene or clip-level breakdowns, building boards, or sharing creative with a client or editor. Explains which Uplifted tools to call, in what order, and how to present the results.
+description: Use this skill whenever the user asks about their creative library with the Uplifted connector available — finding assets, footage or a moment in a video, organizing folders, tags and boards, leaving feedback, sharing creative with a client, creator or editor, or seeing which creative performs. Explains which Uplifted tools to call, in what order, and how to present the results.
 ---
 
 # Working with the Uplifted connector
 
-Uplifted is a creative library that ties every asset (video, image, doc) to its ad performance across Meta, TikTok, Google and Snapchat, with AI tags down to the scene. Use its tools to answer from the user's real library and results, not from guesses.
+Uplifted is the AI creative library for creative, brand, marketing and agency teams: every video, image and design in one place, tagged by what's said, shown and felt, searchable down to the moment, and tied to its results across Meta, TikTok, Google and Snapchat where an ad account is connected. Use its tools to answer from the user's real library and results, not from guesses.
 
 ## Before anything else
 1. Call `list_brands` and pick the brand the user means. Every other tool needs its `brandId`. If there are several and the request doesn't say which, ask.
