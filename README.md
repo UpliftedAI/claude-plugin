@@ -26,6 +26,9 @@ This plugin brings that library into Claude. It pairs the Uplifted connector wit
 
 Most skills also work on a pasted export if the connector isn't connected.
 
+- **Ready-made prompts** from the connector, in Claude's "+" menu: Find footage, Build a board, Tidy the library, Share creative, Review a video, What's working, What to test next, and Write a brief.
+- **Built-in guides:** the connector tells Claude how to work with your library and can hand it Uplifted's full method for each kind of task (finding assets, organizing, boards, sharing and review, analytics, concepts and hooks, test ideas, briefs and scripts).
+
 ## Requirements
 
 An Uplifted account. Performance data needs an ad account connected in Uplifted; creative clips depend on your plan.
