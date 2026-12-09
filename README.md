@@ -29,6 +29,39 @@ Most skills also work on a pasted export if the connector isn't connected.
 - **Ready-made prompts** from the connector, in Claude's "+" menu: Find footage, Build a board, Tidy the library, Share creative, Review a video, What's working, What to test next, and Write a brief.
 - **Built-in guides:** the connector tells Claude how to work with your library and can hand it Uplifted's full method for each kind of task (finding assets, organizing, boards, sharing and review, analytics, concepts and hooks, test ideas, briefs and scripts).
 
+## What the connector's tools can do
+
+The connector has tools that only read and tools that change your library. Tools that delete or change something are marked destructive, so Claude can ask you before it runs them. Everything stays inside your Uplifted workspace unless you share it.
+
+- **Read (change nothing):**
+  - search assets;
+  - read asset details, transcripts and comments;
+  - list brands, boards, tags, fields and share links;
+  - read creative performance and rankings;
+  - read Uplifted's guides.
+- **Add:** upload files; create folders, boards, tags and tag categories; copy assets; add assets to boards; comment on an asset or on a moment in a video.
+- **Change:**
+  - rename or edit assets, boards, tags and tag categories;
+  - move assets between folders and boards;
+  - set or clear custom field values;
+  - change board review statuses;
+  - save the brand's performance brief (its default analytics settings).
+- **Delete:**
+  - **assets and folders.** Deleting a folder deletes everything in it.
+  - **boards,** with their sub-boards and share links. The assets stay in the library.
+  - **tags and tag categories.**
+  - **assets from boards.** This only removes them from the board.
+  - **share links.** Revoking one makes it stop working for everyone who has it.
+- **Change access:**
+  - create a public share link for an asset or folder; anyone with the link can open it without signing in;
+  - turn download or upload on or off for a link; upload lets anyone with the link add files to that folder;
+  - revoke a link.
+
+  The connector does not invite people or change who belongs to your workspace.
+- **Send:** nothing. The connector sends no emails or messages. A share link reaches someone only if you pass it on.
+- **Publish:** only Uplifted staff accounts get these tools. They draft, publish, unpublish and delete Uplifted's own "What's new" product-update posts, and run a staff usage export. Customer accounts do not get them.
+- **Pay:** nothing. The connector cannot buy, pay or change billing.
+
 ## Requirements
 
 An Uplifted account. Performance data needs an ad account connected in Uplifted; creative clips depend on your plan.
